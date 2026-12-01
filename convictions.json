@@ -41,21 +41,21 @@
       "trailing_stop_pct": 8.0
     },
     {
-      "action": "trim",
+      "action": "sell",
       "currency": "EUR",
-      "entry_plan": "Allègement de moitié le 16/11 à 88,32 € après objectif atteint ; solde conservé vers 100 €, stop suiveur -8 % relevé à ~86,70 €.",
+      "entry_plan": "Objectif 100 € atteint en clôture le 01/12/2026 (100,44 €) — solde vendu. Ré-entrée possible sur repli confirmé vers 90 €.",
       "name": "Sanofi",
       "partial_tp": {
         "sell_pct": 50.0,
         "trigger_pct": 6.0
       },
-      "rationale": "Bond de +9,9 % le 24/11/2026 (85,26 € → 93,58 €, plus haut du jour 94,27 €) — plus forte hausse journalière depuis 2008 — sur l'annonce du rachat d'Insmed pour 41 Md$ en numéraire (175 $/action, prime ~17,5 %), la plus grosse acquisition de Sanofi depuis plus de vingt ans. L'opération ajoute un portefeuille respiratoire commercial et un pipeline qui diversifie le groupe au-delà du Dupixent ; relutive pour le bénéfice net par action d'ici fin 2028, clôture attendue au 1er semestre 2027, financée par dette et trésorerie. La thèse change de nature : ce n'est plus seulement une histoire de pipeline, c'est un repositionnement stratégique salué par le marché. Le 25/11, le titre poursuit à +4,9 % (98,16 €, plus haut du jour 98,86 €) et s'approche de l'objectif de 100 €. Le 26/11, il consolide à 98,83 € (plus haut du jour 99,87 €), à 1,2 % de l'objectif. Stop suiveur -8 % relevé à ~91,88 € (sous le plus haut du jour de 99,87 €) pour protéger le gain (+35 % environ depuis l'entrée sous 73 €). Risque d'exécution : intégration d'une opération de 41 Md$ financée en partie par de la dette.",
+      "rationale": "Objectif atteint le 01/12/2026 : Sanofi clôture à 100,44 € (+2,5 % sur la séance, plus haut du jour proche du plus haut annuel de 100,64 €), franchissant la barre des 100 € visée depuis l'allègement du 16/11. Le solde de la position (moitié conservée après la vente à 88,32 € le 16/11) est vendu : gain total d'environ +35 % depuis l'entrée sous 73 €. La thèse du repositionnement stratégique (rachat d'Insmed pour 41 Md$, relutif d'ici fin 2028) est validée par le marché ; à 100 €, le titre est à son plus haut de l'année et le risque d'exécution de l'intégration justifie de sécuriser le gain plutôt que de viser plus haut dans ce test. Stop suiveur (91,88 €) non touché.",
       "risks": "Échecs cliniques, pression sur les prix aux US.",
-      "stop_loss": "~91,88 €",
+      "stop_loss": "~91,88 € (non touché — objectif atteint)",
       "stop_price": 91.88,
       "symbol": "SAN.PA",
-      "target": "100 €",
-      "target_pct": 6.75,
+      "target": "100 € (atteint le 01/12/2026)",
+      "target_pct": 0.0,
       "target_price": 100.0,
       "thesis": "Pipeline pharma (Dupixent et suivants), décote face aux pairs, rendement ~5 %.",
       "trailing_stop_pct": 8.0
@@ -184,7 +184,7 @@
       "trailing_stop_pct": 15.0
     }
   ],
-  "notes": "Flux v17 (26/11/2026) : LVMH RÉ-ENTRÉE — clôture à 401,05 € (+2,6 %), au-dessus du seuil de 397 € et des 400 €, cinq clôtures en reprise ; UBS confirme « Buy » (objectif 510 €), succession clarifiée (statuts Agache, limite d'âge 95 ans), rebond des marchés européens ; stop suiveur réarmé ~369 €, objectif 480 €. Sanofi 98,83 € (plus haut 99,87 €), à 1,2 % de l'objectif de 100 € — stop suiveur relevé à ~91,88 €. TotalEnergies 78,36 € (stop 75,60 € non touché ; -4,6 % depuis la ré-entrée à 82,17 € — thèse inchangée). ASML rebondit à 1 168,20 € (+3,2 %) mais reste sous le seuil de ré-entrée de 1 300 €. Microsoft 489,93 $ (seuil 515 $), Apple 355,58 $ (stop 295 $). Marchés US fermés le 26/11 (Thanksgiving) : cours US = clôtures du 25/11. Cryptos toujours sous leurs seuils de ré-entrée (BTC 55 108 € / 66 000 €, ETH 1 542,72 € / 1 950 €, SOL 64,75 € / 85 €), poche crypto vide. Pistes de réflexion, pas des conseils d'achat.",
+  "notes": "Flux v18 (01/12/2026) : SANOFI — OBJECTIF ATTEINT, position soldée : clôture à 100,44 € (+2,5 %), au-dessus des 100 € visés ; gain total ~+35 % depuis l'entrée sous 73 € (moitié vendue à 88,32 € le 16/11, solde à ~100,44 €). LVMH 398,00 € (détachement de l'acompte de 5,50 € le 01/12 ; stop 369 €). TotalEnergies rebondit à 80,47 € (+1,7 %, stop 75,60 €). ASML poursuit son rebond à 1 216,20 € mais reste sous le seuil de ré-entrée de 1 300 €. Microsoft poursuit sa baisse à 476,20 $ en séance (seuil 515 $), Apple 349,42 $ en séance (stop 295 $). Cryptos en rebond (BTC 55 535 €, ETH 1 546 €, SOL 67,22 €, +3 à +4 %) mais toujours loin des seuils de ré-entrée (66 000 € / 1 950 € / 85 €), poche crypto vide. Cours US = séance du 01/12 en cours à 19h14 CET. Pistes de réflexion, pas des conseils d'achat.",
   "publisher": "Best_Pasqua",
   "test": {
     "benchmark": "^FCHI",
@@ -192,6 +192,6 @@
     "max_drawdown_pct": 8.0,
     "start_date": "2026-10-18"
   },
-  "updated_at": "2026-11-26",
-  "version": 17
+  "updated_at": "2026-12-01",
+  "version": 18
 }
